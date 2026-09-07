@@ -52,13 +52,13 @@ Clash for Windows（简称 CFW）是一款基于 Electron 框架开发的图形�
 
 远程订阅地址即通过 URL 链接导入，一般的服务商都会直接提供Clash节点地址，直接复制服务商提供的节点订阅地址即可。然后点击界面左侧菜单 配置，在顶部输入框填入刚才复制的 URL 连接地址并点击 下载 即可，下载完成后点击对应的配置文件即可添加配置文件，如下图所示。
 
-![alt](url)
+![Clash for Windows 远程订阅地址](https://github.com/user-attachments/assets/e7651f39-91e5-4dae-b6a7-44a020f05856)
 
 #### 本地配置文件
 
 本地配置文件即通过本地文件拖拽导入，一般为无法通过远程订阅地址导入的情况下使用，可尝试在浏览器中下载配置文件后直接通过拖拽方式导入或点击 Import 导入，如下图所示。
 
-![alt](url)
+![Clash for Windows 本地配置文件](https://github.com/user-attachments/assets/611d27a8-ff98-4a08-8cbc-72fc12ce0df8)
 
 #### 选择代理节点
 
@@ -73,13 +73,13 @@ Clash for Windows（简称 CFW）是一款基于 Electron 框架开发的图形�
 
 然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示：
 
-![alt](url)
+![Clash for Windows 选择代理节点](https://github.com/user-attachments/assets/948a847f-7e66-4227-9235-e25aa115f600)
 
 ### 启用代理
 
 启用代理，需要点击界面左侧菜单 主页 选项卡，找到 系统代理 并开启开关即可，开启状态下按钮状态为绿色，如下图所示为开启状态。
 
-![alt](url)
+![Clash for Windows 启用代理](https://github.com/user-attachments/assets/bb551300-3660-4e0a-9f72-5afdd373670a)
 
 ## 更多推荐
 

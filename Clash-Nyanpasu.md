@@ -54,13 +54,13 @@ Clash Nyanpasu 是一款基于 Tauri 框架开发的开源图形化客户端，�
 
 然后点击界面左侧菜单 配置，在顶部输入框填入刚才复制的 URL 连接地址并点击 下载图标 即可，下载完成后点击对应的配置文件即可添加配置文件，如下图所示。
 
-![alt](url)
+![Clash Nyanpasu 远程订阅地址](https://github.com/user-attachments/assets/4b50bc7d-3b4b-4d2f-abda-80180aa0dde3)
 
 #### 成功导入配置文件
 
 无论是远程配置文件方式导入节点还是本地配置文件方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
 
-![alt](url)
+![Clash Nyanpasu 成功导入配置文件](https://github.com/user-attachments/assets/168fa270-c2dc-46ba-9248-bc47569db3ab)
 
 #### 选择代理节点
 
@@ -74,7 +74,7 @@ Clash Nyanpasu 是一款基于 Tauri 框架开发的开源图形化客户端，�
 
 然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示。
 
-![alt](url)
+![Clash Nyanpasu 选择代理节点](https://github.com/user-attachments/assets/ec23a241-cd46-4682-b6f3-05040575653a)
 
 上图中界面右小角的图标为延迟测试，在出来的结果当中，数字越小则表明速度越快。
 
@@ -82,7 +82,7 @@ Clash Nyanpasu 是一款基于 Tauri 框架开发的开源图形化客户端，�
 
 启用系统代理，需要点击界面左侧菜单 概览 选项卡，找到 代理接管状态 并单击 系统代理 即可，开启状态下代理接管状态字样旁边会出现 Success 字样，如下图所示。
 
-![alt](url)
+![Clash Nyanpasu 启用代理](https://github.com/user-attachments/assets/ce0f4afb-fbf6-4476-8e93-b20ff126da43)
 
 ## 更多推荐
 

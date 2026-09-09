@@ -41,29 +41,29 @@ ClashX Meta 是一款基于开源项目 Mihomo（原 Clash Meta）内核开发�
 
 启动软件，点击状态栏中的小猫咪软件图标，打开【主菜单】 -> 【配置】 -> 【托管配置】 -> 【管理】，如下图所示。
 
-![alt](url)
+![ClashX Meta 配置文件管理](https://github.com/user-attachments/assets/b5d3b102-d4de-41c3-98aa-6f746f56cafc)
 
 随后在弹出的托管的配置文件窗口中，点击添加按钮，如下图所示。
 
-![alt](url)
+![ClashX Meta 托管的配置文件](https://github.com/user-attachments/assets/7e45636d-051d-4433-bf3a-5c861af567d6)
 
 在弹出的添加托管配置文件窗口中，在 Url 处输入Clash节点订阅地址，在 Config Name 处输入配置文件名称，点击确定按钮即可完成机场订阅的添加，如下图所示。
 
-![alt](url)
+![ClashX Meta 添加托管配置文件](https://github.com/user-attachments/assets/7dc76448-c337-41b1-9ed5-5605f1b31dd3)
 
 点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【配置】，选择刚刚添加的配置文件，如下图所示。
 
-![alt](url)
+![ClashX Meta 选择配置文件](https://github.com/user-attachments/assets/063d6741-4a56-4610-974c-bfcf7aac4e27)
 
 点击状态栏中的小猫咪软件图标，打开【主菜单】可以看到出站模式下有国外流量等选项，选择任意节点即可选择系统代理，如下图所示。
 
-![alt](url)
+![ClashX Meta 选择代理节点](https://github.com/user-attachments/assets/261ed229-0da9-491b-be54-a33a21becdd3)
 
 ### 开启系统代理
 
 点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【设置为系统代理】，即可启动软件代理，启动后【设置为系统代理】前会出现【√】如下图所示。
 
-![alt](url)
+![ClashX Meta 设置为系统代理](https://github.com/user-attachments/assets/e7698c59-5a36-4371-b1ba-e8c538c179c3)
 
 此时状态栏小喵咪图标的颜色会变色，同时使用代理上网会显示实时速率，至此Clash节点订阅地址设置完成，即可开始科学上网了。
 
@@ -71,7 +71,7 @@ ClashX Meta 是一款基于开源项目 Mihomo（原 Clash Meta）内核开发�
 
 点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【出站模式】，即可选择出站模式，如下图所示。
 
-![alt](url)
+![ClashX Meta 出站模式](https://github.com/user-attachments/assets/09692ecd-1b64-458c-bf0a-515589864198)
 
 软件一共有三种出站模式，分别是全局连接、规则判断、直接连接。
 

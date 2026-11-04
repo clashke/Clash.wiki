@@ -1,59 +1,40 @@
 <div align="center">
-  <a href="https://github.com/clashke/Clash" title="Clash下载官网客户端分享">
-  <img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/488a36a5-cddf-4881-8bf0-d7d952bda07e" />
-  </a>
-  <h1>Clash下载官网客户端分享</h1>
-  <p>
-    <b>Clash全平台下载官网客户端分享 | Windows / macOS / Android / iOS / Linux / OpenWRT</b>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
-    <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
-  </p>
+  <h1>ClashX / ClashX Meta macOS 下载</h1>
+  <p><b>菜单栏老 ClashX 停了，现在多半用 ClashX Meta</b></p>
 </div>
 
-如果你觉得这个项目对你有帮助，欢迎点右上角的**Star**⭐ 支持一下！
+Mac 上想挂菜单栏，用 **ClashX Meta**。想要完整窗口设置，换 **Clash Verge Rev**。原版 ClashX 别继续当主力。
 
-## :computer: Clash下载总览 (含备份仓库下载本地下载)
+## Mac 上两句话
+菜单栏 → **ClashX Meta**  
+大面板 → **Clash Verge Rev**
 
-| 客户端                    | 维护状态 | Windows | macOS | Linux | iOS | Android | 仓库 | 教程 |
-|------------------------|------|---------|-------|-------|-----|---------|----|----|
-| [Bettbox](https://getbettbox.org/?utm_source=github&utm_medium=clash-clashke) | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :white_check_mark:       | [官方](https://github.com/appshubcc/Bettbox/releases) | [教程](https://getbettbox.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash for Android](https://clashforandroid.org/?utm_source=github&utm_medium=clash-clashke)      | :red_circle:    | :x:       | :x:     | :x:     | :x:   | :white_check_mark:       | [备份](https://github.com/clashke/Clash-for-Android) | [教程](https://clashforandroid.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash for Windows](https://clashforwindows.org/?utm_source=github&utm_medium=clash-clashke)      | :red_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [备份](https://github.com/clashke/Clash-for-Windows) | [教程](https://clashforwindows.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash Meta for Android](https://clashmetaforandroid.org/?utm_source=github&utm_medium=clash-clashke) | :green_circle:    | :x:       | :x:     | :x:     | :x:   | :white_check_mark:       | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) | [教程](https://clashmetaforandroid.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clash-clashke)               | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :white_check_mark:   | :white_check_mark:       | [官方](https://github.com/KaringX/clashmi/releases) | [教程](https://clash-mi.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash Nyanpasu](https://clashnyanpasu.org/?utm_source=github&utm_medium=clash-clashke)         | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/LibNyanpasu/clash-nyanpasu/releases) | [教程](https://clashnyanpasu.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash Party](https://clash-party.org/?utm_source=github&utm_medium=clash-clashke)            | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/mihomo-party-org/clash-party/releases) | [教程](https://clash-party.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash Verge](https://clashverge.org/?utm_source=github&utm_medium=clash-clashke)            | :red_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/zzzgydi/clash-verge/releases) | [教程](https://clashverge.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Clash Verge Rev](https://clashvergerev.org/?utm_source=github&utm_medium=clash-clashke)        | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [教程](https://clashvergerev.org/?utm_source=github&utm_medium=clash-clashke) |
-| [ClashN](https://getclashn.org/?utm_source=github&utm_medium=clash-clashke)                 | :red_circle:    | :white_check_mark:       | :x:     | :x:     | :x:   | :x:       | [官方](https://github.com/2dust/clashN/releases) | [教程](https://getclashn.org/?utm_source=github&utm_medium=clash-clashke) |
-| [ClashBox](https://clashbox.org/?utm_source=github&utm_medium=clash-clashke) | :green_circle:    | :x:       | :x:     | :x:     | :x:   | :white_check_mark:       | [官方](https://github.com/xiaobaigroup/ClashBox/releases) | [教程](https://clashbox.org/?utm_source=github&utm_medium=clash-clashke) |
-| [ClashX](https://clashx.org/?utm_source=github&utm_medium=clash-clashke)                 | :red_circle:    | :x:       | :white_check_mark:     | :x:     | :x:   | :x:       | [备份](https://github.com/clashke/ClashX) | [教程](https://clashx.org/?utm_source=github&utm_medium=clash-clashke) |
-| [ClashX Meta](https://clashxmeta.org/?utm_source=github&utm_medium=clash-clashke)            | :green_circle:    | :x:       | :white_check_mark:     | :x:     | :x:   | :x:       | [官方](https://github.com/MetaCubeX/ClashX.Meta/releases) | [教程](https://clashxmeta.org/?utm_source=github&utm_medium=clash-clashke) |
-| [FlClash](https://getflclash.org/?utm_source=github&utm_medium=clash-clashke)                | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :white_check_mark:       | [官方](https://github.com/chen08209/FlClash/releases) | [教程](https://getflclash.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Hiddify](https://gethiddify.org/?utm_source=github&utm_medium=clash-clashke)                | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :white_check_mark:   | :white_check_mark:       | [官方](https://github.com/hiddify/hiddify-app/releases) | [教程](https://gethiddify.org/?utm_source=github&utm_medium=clash-clashke) |
-| [Sparkle](https://getsparkle.org/?utm_source=github&utm_medium=clash-clashke)                | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/xishang0128/sparkle/releases) | [教程](https://getsparkle.org/?utm_source=github&utm_medium=clash-clashke) |
+| 客户端 | 还能用吗 | 平台 | 备注 |
+|---|---|---|---|
+| [ClashX](https://github.com/clashke/Clash/wiki/ClashX) | 别当主力 | macOS | 仅备份 |
+| [ClashX Meta](https://github.com/clashke/Clash/wiki/ClashX-Meta) | 还能用 | macOS | 优先 |
+| [Clash Verge Rev](https://github.com/clashke/Clash/wiki/Clash-Verge-Rev) | 还能用 | Win / Mac / Linux | 看喜好 |
+| [Sparkle](https://github.com/clashke/Clash/wiki/Sparkle) | 还能用 | Win / Mac / Linux | 看喜好 |
+| [V2rayU](https://github.com/clashke/Clash/wiki/V2rayU) | 还能用 | macOS | 看喜好 |
+| [Bettbox](https://github.com/clashke/Clash/wiki/Bettbox) | 还能用 | Win / Mac / Linux / Android | 看喜好 |
+| [Clash Meta for Android](https://github.com/clashke/Clash/wiki/Clash-Meta-For-Android) | 还能用 | Android | 看喜好 |
+| [Clash Mi](https://github.com/clashke/Clash/wiki/Clash-Mi) | 还能用 | Win / Mac / Linux / iOS / Android | 看喜好 |
+| [Clash Nyanpasu](https://github.com/clashke/Clash/wiki/Clash-Nyanpasu) | 还能用 | Win / Mac / Linux | 看喜好 |
+| [Clash Verge](https://github.com/clashke/Clash/wiki/Clash-Verge) | 别当主力 | Win / Mac / Linux | 仅备份 |
+| [Clash for Android](https://github.com/clashke/Clash/wiki/Clash-for-Android) | 别当主力 | Android | 仅备份 |
+| [Clash for Windows](https://github.com/clashke/Clash/wiki/Clash-for-Windows) | 别当主力 | Win / Mac / Linux | 仅备份 |
+| [FlClash](https://github.com/clashke/Clash/wiki/FlClash) | 还能用 | Win / Mac / Linux / Android | 看喜好 |
+| [Karing](https://github.com/clashke/Clash/wiki/Karing) | 还能用 | 多端含 iOS | 看喜好 |
+| [Surfboard](https://github.com/clashke/Clash/wiki/Surfboard) | 还能用 | Android | 看喜好 |
+| [v2rayN](https://github.com/clashke/Clash/wiki/v2rayN) | 还能用 | Win / Mac / Linux | 看喜好 |
+| [v2rayNG](https://github.com/clashke/Clash/wiki/v2rayNG) | 还能用 | Android | 看喜好 |
 
+## 练手用的订阅入口
 
-## :memo: Clash节点资源
-
-### 扬帆云
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clashke-github.affout.com/yangfanyun/)
-
-### 疾风云
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clashke-github.affout.com/jfcloud/)
-
-### 大哥云
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clashke-github.affout.com/dageyun/)
-
-### 龙猫云
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clashke-github.affout.com/totorocloud/)
-
-### 肥猫云
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！
-- **优惠购买**：[优惠购买链接](https://clashke-github.affout.com/fatcatcloud/)
+| 名字 | 一句话 | 链接 |
+|---|---|---|
+| 扬帆云 | 年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。 | [打开](https://clashke-github.affout.com/yangfanyun/) |
+| 疾风云 | 年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。 | [打开](https://clashke-github.affout.com/jfcloud/) |
+| 大哥云 | 年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。 | [打开](https://clashke-github.affout.com/dageyun/) |
+| 龙猫云 | 年付低至15元/月。高品质IPLC专线加密隧道，解锁流媒体及ChatGPT等各类AI。 | [打开](https://clashke-github.affout.com/totorocloud/) |
+| 肥猫云 | 年付低至6元/月。全专线中转隧道，大带宽不限设备数。高峰时段流媒体4K秒开。 | [打开](https://clashke-github.affout.com/fatcatcloud/) |

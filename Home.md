@@ -1,40 +1,21 @@
-<div align="center">
-  <h1>ClashX / ClashX Meta macOS 下载</h1>
-  <p><b>菜单栏老 ClashX 停了，现在多半用 ClashX Meta</b></p>
-</div>
+# 写给还在用 ClashX 的 Mac 用户
 
-Mac 上想挂菜单栏，用 **ClashX Meta**。想要完整窗口设置，换 **Clash Verge Rev**。原版 ClashX 别继续当主力。
+菜单栏那只鸟（ClashX）停更有一阵子了。你要是只想「点一下菜单栏就代理」，现在对位的是 **ClashX Meta**。
 
-## Mac 上两句话
-菜单栏 → **ClashX Meta**  
-大面板 → **Clash Verge Rev**
+要是你其实更常改规则、看日志、切换配置文件，别硬留在菜单栏里——换 **Clash Verge Rev** 的窗口更省事。
 
-| 客户端 | 还能用吗 | 平台 | 备注 |
-|---|---|---|---|
-| [ClashX](https://github.com/clashke/Clash/wiki/ClashX) | 别当主力 | macOS | 仅备份 |
-| [ClashX Meta](https://github.com/clashke/Clash/wiki/ClashX-Meta) | 还能用 | macOS | 优先 |
-| [Clash Verge Rev](https://github.com/clashke/Clash/wiki/Clash-Verge-Rev) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Sparkle](https://github.com/clashke/Clash/wiki/Sparkle) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [V2rayU](https://github.com/clashke/Clash/wiki/V2rayU) | 还能用 | macOS | 看喜好 |
-| [Bettbox](https://github.com/clashke/Clash/wiki/Bettbox) | 还能用 | Win / Mac / Linux / Android | 看喜好 |
-| [Clash Meta for Android](https://github.com/clashke/Clash/wiki/Clash-Meta-For-Android) | 还能用 | Android | 看喜好 |
-| [Clash Mi](https://github.com/clashke/Clash/wiki/Clash-Mi) | 还能用 | Win / Mac / Linux / iOS / Android | 看喜好 |
-| [Clash Nyanpasu](https://github.com/clashke/Clash/wiki/Clash-Nyanpasu) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Clash Verge](https://github.com/clashke/Clash/wiki/Clash-Verge) | 别当主力 | Win / Mac / Linux | 仅备份 |
-| [Clash for Android](https://github.com/clashke/Clash/wiki/Clash-for-Android) | 别当主力 | Android | 仅备份 |
-| [Clash for Windows](https://github.com/clashke/Clash/wiki/Clash-for-Windows) | 别当主力 | Win / Mac / Linux | 仅备份 |
-| [FlClash](https://github.com/clashke/Clash/wiki/FlClash) | 还能用 | Win / Mac / Linux / Android | 看喜好 |
-| [Karing](https://github.com/clashke/Clash/wiki/Karing) | 还能用 | 多端含 iOS | 看喜好 |
-| [Surfboard](https://github.com/clashke/Clash/wiki/Surfboard) | 还能用 | Android | 看喜好 |
-| [v2rayN](https://github.com/clashke/Clash/wiki/v2rayN) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [v2rayNG](https://github.com/clashke/Clash/wiki/v2rayNG) | 还能用 | Android | 看喜好 |
+- 菜单栏路线 → [ClashX Meta](https://github.com/clashke/Clash/wiki/ClashX-Meta)  
+- 大面板路线 → [Clash Verge Rev](https://github.com/clashke/Clash/wiki/Clash-Verge-Rev)  
+- 旧包备份 → [ClashX](https://github.com/clashke/Clash/wiki/ClashX)
 
-## 练手用的订阅入口
+顺手提一下同生态：[Sparkle](https://github.com/clashke/Clash/wiki/Sparkle)、[V2rayU](https://github.com/clashke/Clash/wiki/V2rayU)、[FlClash](https://github.com/clashke/Clash/wiki/FlClash)、[Bettbox](https://github.com/clashke/Clash/wiki/Bettbox)。安卓同伴用 [Clash Meta for Android](https://github.com/clashke/Clash/wiki/Clash-Meta-For-Android)。
 
-| 名字 | 一句话 | 链接 |
-|---|---|---|
-| 扬帆云 | 年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。 | [打开](https://clashke-github.affout.com/yangfanyun/) |
-| 疾风云 | 年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。 | [打开](https://clashke-github.affout.com/jfcloud/) |
-| 大哥云 | 年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。 | [打开](https://clashke-github.affout.com/dageyun/) |
-| 龙猫云 | 年付低至15元/月。高品质IPLC专线加密隧道，解锁流媒体及ChatGPT等各类AI。 | [打开](https://clashke-github.affout.com/totorocloud/) |
-| 肥猫云 | 年付低至6元/月。全专线中转隧道，大带宽不限设备数。高峰时段流媒体4K秒开。 | [打开](https://clashke-github.affout.com/fatcatcloud/) |
+### 练手用的订阅入口
+
+| # | 机场 | 说明 |
+| --- | --- | --- |
+| 1 | [扬帆云](https://clashke-github.affout.com/yangfanyun/) | 年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。 |
+| 2 | [疾风云](https://clashke-github.affout.com/jfcloud/) | 年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。 |
+| 3 | [大哥云](https://clashke-github.affout.com/dageyun/) | 年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。 |
+| 4 | [龙猫云](https://clashke-github.affout.com/totorocloud/) | 年付低至15元/月。高品质IPLC专线加密隧道，解锁流媒体及ChatGPT等各类AI。 |
+| 5 | [肥猫云](https://clashke-github.affout.com/fatcatcloud/) | 年付低至6元/月。全专线中转隧道，大带宽不限设备数。高峰时段流媒体4K秒开。 |

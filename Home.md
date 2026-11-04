@@ -1,4 +1,4 @@
-# 写给还在用 ClashX 的 Mac 用户
+# ClashX 停更了：Mac 用 ClashX Meta 还是 Clash Verge Rev
 
 菜单栏那只鸟（[[ClashX|ClashX]]）停更有一阵子了。你要是只想「点一下菜单栏就代理」，现在对位的是 [[ClashX-Meta|ClashX Meta]]。
 

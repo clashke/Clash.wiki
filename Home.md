@@ -1,4 +1,4 @@
-# ClashX 停更了：Mac 用 ClashX Meta 还是 Clash Verge Rev
+# Mac 上 ClashX Meta 和 Clash Verge Rev 怎么选
 
 菜单栏那只鸟（[[ClashX|ClashX]]）停更有一阵子了。你要是只想「点一下菜单栏就代理」，现在对位的是 [[ClashX-Meta|ClashX Meta]]。
 
@@ -23,11 +23,11 @@
 
 ## 其它平台入口（同库）
 
-安卓 [[Clash-Meta-For-Android|Clash Meta for Android]] · 旧安卓备份 [[Clash-for-Android|Clash for Android]] · 桌面旧壳备份 [[Clash-for-Windows|Clash for Windows]] / [[Clash-Verge|Clash Verge]] · 多端 [[Clash-Mi|Clash Mi]] / [[Karing|Karing]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]]
+安卓 [[Clash-Meta-For-Android|Clash Meta for Android]] · 旧安卓备份 [[Clash-for-Android|Clash for Android]] · 桌面旧客户端备份 [[Clash-for-Windows|Clash for Windows]] / [[Clash-Verge|Clash Verge]] · 多端 [[Clash-Mi|Clash Mi]] / [[Karing|Karing]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]]
 
 ## 和「只下安装包」有关的提醒
 
-从第三方站下的 ClashX 改装包很多夹带；本 Wiki 只链到各客户端说明页里的来源说明。菜单栏壳体积小，更要小心来路。装好后看一次「关于」里的版本与仓库是否对得上。
+从第三方站下的 ClashX 改装包很多夹带；本 Wiki 只链到各客户端说明页里的来源说明。菜单栏客户端体积小，更要小心来路。装好后看一次「关于」里的版本与仓库是否对得上。
 
 ## 练手用的订阅入口
 
